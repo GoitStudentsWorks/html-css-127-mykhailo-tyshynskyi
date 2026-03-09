@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/project-Millennium_Falcon/",
+    "build": "vite build --base=/html-css-127-mykhailo-tyshynskyi/",
     "preview": "vite preview"
   },
   "devDependencies": {
